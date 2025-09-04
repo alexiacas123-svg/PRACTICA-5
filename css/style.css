@@ -1,0 +1,32 @@
+body {
+
+    background-color: #4a89f6;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 22px;
+}
+td
+{
+    vertical-align: text-top;
+}
+
+ul{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    color: rgb(10, 17, 24);
+}
+
+div {
+    color: rgb(41, 58, 172);
+    height: 100%;
+    height: 100%;
+    padding: 20px 10px 20px 40px;
+    margin: 10%;
+    border: 1px solid #ebdfe2;
+    background-color: rgb(254, 254, 254);
+    border-radius: 15px;
+    border: solid 2px #fefefe;
+    border-radius: 15px 0px 15px 0px;
+    box-shadow:2px 2px 5px #04047e;
+}
